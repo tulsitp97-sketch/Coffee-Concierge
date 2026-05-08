@@ -1,0 +1,10 @@
+{
+  "name": "coffee-concierge-bot",
+  "version": "1.0.0",
+  "description": "A Claude-powered coffee shop recommendation chatbot.",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0"
+  }
+}
